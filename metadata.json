@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS — Personal Dashboard Futurista",
+  "description": "Centro de control y dashboard personal futurista para organizar proyectos, tareas, accesos directos, notas y productividad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
